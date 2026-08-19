@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Pendaftaran Lomba Casa Nawasena 17Fest 2026",
+  "description": "Aplikasi pendaftaran peserta lomba HUT RI Casa Nawasena 17Fest 2026 dengan QR Code, scan admin, dan ekspor CSV.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
